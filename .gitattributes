@@ -1,0 +1,37 @@
+# Set default behavior to automatically normalize line endings
+* text=auto
+
+# Explicitly declare text files
+*.java text
+*.xml text
+*.yml text
+*.yaml text
+*.properties text
+*.md text
+*.txt text
+*.sh text bat
+
+# Declare files that will always have CRLF line endings on checkout
+*.bat text eol=crlf
+*.sh text eol=lf
+
+# Denote all files that are truly binary
+*.jar binary
+*.class binary
+*.so binary
+*.dll binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.rar binary
+*.war binary
+
+# Auto detect text files and perform LF normalization
+# Windows users should checkout using Windows line endings
